@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/FF-Arsenal-Action-Shooting-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**FF Arsenal** — 100+ action and shooting games in one streamlined mobile app.
+**FF Arsenal** — Más de 100 juegos de acción y disparos en una sola app móvil.
 
-[**⬇ Download FF Arsenal APK**](https://github.com/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/releases/download/v15/FF-Arsenal-v15.apk) · [Todas las versiones](https://github.com/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/releases) · [Sitio web](https://wireonweblabs.netlify.app/app/ffarsenal)
+[**⬇ Descargar FF Arsenal APK**](https://github.com/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/releases/download/v15/FF-Arsenal-v15.apk) · [Todas las versiones](https://github.com/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/releases) · [Sitio web](https://wireonweblabs.netlify.app/app/ffarsenal)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="FF Arsenal banner" />
@@ -22,12 +22,12 @@
 
 ## Características
 
-- **100+ Action & Shooting Games:** an extensive library of casual combat titles.
-- **Optimized Mobile Controls:** smooth, responsive mechanics tailored for touchscreens.
-- **Genre Variety:** FPS, TPS, Sniper and Battle Royale formats.
-- **Content Updates:** regular additions with fresh mechanics, arenas and equipment themes.
-- **Flexible Play Modes:** selective offline and online challenges.
-- **Immersive Audio & Visuals:** styled graphics and realistic sound design.
+- **Más de 100 juegos de acción:** amplia biblioteca de títulos de combate casual.
+- **Controles móviles optimizados:** mecánicas fluidas y receptivas para pantallas táctiles.
+- **Variedad de géneros:** formatos FPS, TPS, francotirador y battle royale.
+- **Actualizaciones de contenido:** nuevas mecánicas, arenas y temas de equipo con regularidad.
+- **Modos flexibles:** desafíos offline y online selectivos.
+- **Audio y visuales envolventes:** gráficos estilizados y diseño de sonido realista.
 
 ## Cómo instalar
 
@@ -40,4 +40,4 @@
 
 Creado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Soporte: wireonweblabs@gmail.com
 
-<sub>Palabras clave: ff arsenal, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Palabras clave: ff arsenal, juegos de disparos, acción móvil, juegos android, juegos móviles, descargar apk</sub>

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/FF-Arsenal-Action-Shooting-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**FF Arsenal** — 100+ action and shooting games in one streamlined mobile app.
+**FF Arsenal** — 100 本以上のアクション＆シューティングをひとつのモバイルアプリに。
 
-[**⬇ Download FF Arsenal APK**](https://github.com/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/releases/download/v15/FF-Arsenal-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/ffarsenal)
+[**⬇ FF Arsenal APK をダウンロード**](https://github.com/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/releases/download/v15/FF-Arsenal-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/FF-Arsenal-Action-Shooting-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/ffarsenal)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="FF Arsenal banner" />
@@ -22,12 +22,12 @@
 
 ## 主な機能
 
-- **100+ Action & Shooting Games:** an extensive library of casual combat titles.
-- **Optimized Mobile Controls:** smooth, responsive mechanics tailored for touchscreens.
-- **Genre Variety:** FPS, TPS, Sniper and Battle Royale formats.
-- **Content Updates:** regular additions with fresh mechanics, arenas and equipment themes.
-- **Flexible Play Modes:** selective offline and online challenges.
-- **Immersive Audio & Visuals:** styled graphics and realistic sound design.
+- **100+ アクション＆シューティング：** 豊富なカジュアル戦闘タイトルを収録。
+- **最適化されたモバイル操作：** タッチ画面向けの滑らかで反応の良い操作。
+- **多彩なジャンル：** FPS、TPS、スナイパー、バトルロイヤル形式。
+- **コンテンツ更新：** 新メカニクス、アリーナ、装備テーマを定期追加。
+- **柔軟なプレイモード：** オフライン・オンラインの選択式チャレンジ。
+- **没入感のある音と映像：** スタイライズされたグラフィックとリアルなサウンド。
 
 ## インストール方法
 
@@ -40,4 +40,4 @@
 
 開発 [WireonwebLabs](https://wireonweblabs.netlify.app) · サポート: wireonweblabs@gmail.com
 
-<sub>キーワード: ff arsenal, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>キーワード: ff arsenal, シューティング, アクションゲーム, android ゲーム, モバイルゲーム, apk ダウンロード</sub>
